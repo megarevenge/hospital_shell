@@ -1,5 +1,3 @@
-// Saidjanov Jaxongir U2510250
-
 #include <iostream>
 
 using namespace std;
